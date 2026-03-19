@@ -1,0 +1,102 @@
+<div class="container mt-4">
+
+  <!-- TITLE -->
+  <h2 class="text-center mb-4">String Interpolation</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+
+      <!-- INTRO CARD -->
+      <div class="card shadow-sm mb-4 p-3">
+        <p class="lead">
+          Angular string interpolation is a one-way data binding technique that allows you to display dynamic data using <code>{{ text }}</code>.
+        </p>
+
+        <ol>
+          <li><strong>Basic Characteristics</strong></li>
+          <ul>
+            <li>Component Property: {{ common }}</li>
+            <li>Arithmetic: {{ 1 + 1 }}</li>
+            <li>Methods: {{ methods }}</li>
+            <li>String Methods: {{ title.toUpperCase() }}</li>
+          </ul>
+
+          <li class="mt-3"><strong>Working with Objects</strong></li>
+          <ol type="a">
+            <li>Dot Notation: {{ dotnot }}</li>
+            <li>Safe Navigation: {{ dotnot2 }}</li>
+            <li>JSON Pipe: {{ jpipe }}</li>
+          </ol>
+        </ol>
+
+        <h5 class="mt-3">Rules and Constraints</h5>
+        <ul>
+          <li>Must return a value</li>
+          <li>No assignments (=)</li>
+          <li>No global objects</li>
+        </ul>
+      </div>
+
+      <!-- EXAMPLES CARD -->
+      <div class="card text-white bg-info mb-4 shadow">
+        <div class="card-header">Interpolation Examples</div>
+
+        <div class="card-body">
+
+          <h5>A — String Interpolation</h5>
+          <p><strong>{{ title }}</strong></p>
+          <p>{{ studentName }} | {{ courseCode }}</p>
+          <p>{{ currentYear + 1 }}</p>
+          <p>{{ getWelcomeMessage() }}</p>
+          <p>{{ isActive ? 'ACTIVE' : 'INACTIVE' }}</p>
+
+          <hr>
+
+          <h5>B — Objects</h5>
+          <p>{{ user.name }}</p>
+          <p>{{ user.position }}</p>
+          <p>{{ user.department }}</p>
+          <p>{{ user.details?.role }}</p>
+
+          <hr>
+
+          <h5>C — Loop</h5>
+          <ul>
+            @for (skill of skills; track skill) {
+              <li>{{ skill }}</li>
+            }
+          </ul>
+
+          <hr>
+
+          <h5>D — Dropdown</h5>
+          <select class="form-select mb-3">
+            @for (role of roles; track role) {
+              <option>{{ role }}</option>
+            }
+          </select>
+
+          <hr>
+
+          <h5>E — Countries</h5>
+          <select [(ngModel)]="selectedCountryId" class="form-select mb-3">
+            <option disabled>Select country</option>
+            @for (c of countries; track c.id) {
+              <option [value]="c.id">{{ c.name }}</option>
+            }
+          </select>
+
+          <p>Selected: {{ selectedCountryId }}</p>
+
+          <hr>
+
+          <h5>F — JSON Debug</h5>
+          <pre>{{ user | json }}</pre>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>

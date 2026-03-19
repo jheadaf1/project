@@ -1,0 +1,336 @@
+/* Additional custom styles */
+
+/* Cards */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #ff8c00;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(255, 140, 0, 0.6);
+}
+
+/* Buttons */
+.btn {
+  transition: all 0.3s ease;
+  border-color: #ff8c00;
+  color: #ff8c00;
+}
+
+/* Button hover glow */
+.btn:hover {
+  transform: scale(1.05);
+  background-color: #ff8c00;
+  color: white;
+  box-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+}
+
+/* Button click glow */
+.btn:active {
+  transform: scale(0.98);
+  box-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+}
+
+/* Tables */
+.table td {
+  vertical-align: middle;
+}
+
+/* Code blocks */
+code {
+  background-color: #333;
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: #ff8c00;
+}
+
+/* Main title glow */
+h1 {
+  color: #ff8c00;
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+  transition: 0.3s;
+}
+
+h1:hover {
+  text-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00,
+    0 0 80px #ff8c00;
+}
+
+/* Section titles */
+h2 {
+  color: #ff8c00;
+  transition: 0.3s;
+}
+
+h2:hover {
+  text-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+
+/* Lines and separators */
+hr {
+  border-top: 2px solid #ff8c00;
+}
+
+/* Links */
+a {
+  color: #ff8c00;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ff6a00;
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+
+/* HEADER (Dark Red) */
+.navbar {
+  background-color: #8b0000 !important;
+  border-bottom: 3px solid #ff8c00;
+}
+
+.navbar a {
+  color: white !important;
+}
+
+.navbar a:hover {
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00;
+}
+
+/* FOOTER (Dark Red) */
+footer {
+  background-color: #8b0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-top: 3px solid #ff8c00;
+}
+
+/* Footer links glow */
+footer a {
+  color: #ff8c00;
+}
+
+footer a:hover {
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+/* Additional custom styles */
+
+/* Cards */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #ff8c00;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(255, 140, 0, 0.6);
+}
+
+/* Buttons */
+.btn {
+  transition: all 0.3s ease;
+  border-color: #ff8c00;
+  color: #ff8c00;
+}
+
+/* Button hover glow */
+.btn:hover {
+  transform: scale(1.05);
+  background-color: #ff8c00;
+  color: white;
+  box-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+}
+
+/* Button click glow */
+.btn:active {
+  transform: scale(0.98);
+  box-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+}
+
+/* Tables */
+.table td {
+  vertical-align: middle;
+}
+
+/* Code blocks */
+code {
+  background-color: #333;
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: #ff8c00;
+}
+
+/* Main title glow */
+h1 {
+  color: #ff8c00;
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00;
+  transition: 0.3s;
+}
+
+h1:hover {
+  text-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00,
+    0 0 40px #ff8c00,
+    0 0 80px #ff8c00;
+}
+
+/* Section titles */
+h2 {
+  color: #ff8c00;
+  transition: 0.3s;
+}
+
+h2:hover {
+  text-shadow:
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+
+/* Lines and separators */
+hr {
+  border-top: 2px solid #ff8c00;
+}
+
+/* Links */
+a {
+  color: #ff8c00;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ff6a00;
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+
+/* HEADER (Dark Red) */
+.navbar {
+  background-color: #8b0000 !important;
+  border-bottom: 3px solid #ff8c00;
+}
+
+.navbar a {
+  color: white !important;
+}
+
+.navbar a:hover {
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00;
+}
+
+/* FOOTER (Dark Red) */
+footer {
+  background-color: #8b0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-top: 3px solid #ff8c00;
+}
+
+/* Footer links glow */
+footer a {
+  color: #ff8c00;
+}
+
+footer a:hover {
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00,
+    0 0 20px #ff8c00;
+}
+/* FORCE TITLES TO RED */
+h2,
+h2 i,
+.text-success,
+.bi,
+.section-title {
+  color: #ff0000 !important;
+}
+
+/* RED underline for titles */
+h2 {
+  border-bottom: 2px solid #ff0000 !important;
+  padding-bottom: 5px;
+}
+
+/* HEADER (Navbar) DARK RED */
+.navbar {
+  background-color: #8b0000 !important;
+  border-bottom: 3px solid orange !important;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: orange !important;
+  text-shadow: 0 0 10px orange;
+}
+
+/* ICONS beside titles */
+h2 i {
+  color: #ff0000 !important;
+}
+/* HEADER - FORCE RED */
+.navbar,
+.navbar-dark,
+.navbar-expand-lg {
+  background-color: #8b0000 !important;
+  border-bottom: 3px solid #ff8c00 !important;
+}
+
+/* Header text */
+.navbar-brand,
+.navbar .nav-link {
+  color: white !important;
+}
+
+/* Header hover glow */
+.navbar .nav-link:hover {
+  color: #ff8c00 !important;
+  text-shadow:
+    0 0 5px #ff8c00,
+    0 0 10px #ff8c00;
+}

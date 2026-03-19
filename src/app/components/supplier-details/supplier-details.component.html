@@ -1,0 +1,46 @@
+<div class="container mt-4 fade-in" *ngIf="supplier">
+
+  <div class="card shadow-lg p-4">
+
+    <div class="row">
+
+      <!-- LEFT: IMAGE -->
+      <div class="col-md-4 text-center">
+        <img [src]="supplier.image" class="img-fluid rounded shadow">
+        
+        <!-- ⭐ -->
+        <div class="mt-2">
+          <i *ngFor="let star of [].constructor(supplier.rating)"
+             class="bi bi-star-fill text-warning fs-4"></i>
+        </div>
+      </div>
+
+      <!-- RIGHT: DETAILS -->
+      <div class="col-md-8">
+
+        <h3 class="fw-bold">{{ supplier.supplierName }}</h3>
+
+        <label>Name</label>
+        <input [(ngModel)]="supplier.supplierName" class="form-control mb-2">
+
+        <label>Location</label>
+        <input [(ngModel)]="supplier.location" class="form-control mb-2">
+
+        <label>Email</label>
+        <input [(ngModel)]="supplier.email" class="form-control mb-2">
+
+        <label>Contact</label>
+        <input [(ngModel)]="supplier.contactPerson" class="form-control mb-2">
+
+        <label>Phone</label>
+        <input [(ngModel)]="supplier.phone" class="form-control mb-2">
+
+        <button class="btn btn-success me-2" (click)="saveChanges()">Save</button>
+        <button class="btn btn-secondary" (click)="goBack()">Back</button>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
